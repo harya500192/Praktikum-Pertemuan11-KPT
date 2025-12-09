@@ -5608,12 +5608,12 @@
     "5777": {
       "events": {},
       "links": {},
-      "address": "0xD69Af98Eb097E9223e515F6b721fd371E874bD88",
-      "transactionHash": "0xb9b6572f714ecbe93961202e890342c944a39b07e8ce4d646089e7ed265141cf"
+      "address": "0xECFD436F085141A8bB17fCb0E7EdEf01BB05AdB3",
+      "transactionHash": "0xd80dbac824f85477ce48a1cb279645433b48c3908ef1a934c6f48ee14dd90c22"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2025-12-09T00:59:09.625Z",
+  "updatedAt": "2025-12-09T02:55:01.479Z",
   "networkType": "ethereum",
   "devdoc": {
     "methods": {}
